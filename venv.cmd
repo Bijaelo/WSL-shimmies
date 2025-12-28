@@ -10,7 +10,7 @@ for %%A in (%*) do (
 if defined need_script_help (
   echo Usage: venv ^<path-to-venv^>
   echo Creates a venv in WSL with --without-pip, then bootstraps pip.
-  echo Example: venv C:\path\to\.venv
+  echo Example: venv %USERPROFILE%\project\.venv
   exit /b 0
 )
 if defined need_python_help (

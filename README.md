@@ -16,7 +16,7 @@ All scripts support `/h` or `/help` for usage text. Some also accept `-h` or `--
 Prerequisites:
 - WSL is installed and reachable via `wsl.exe`.
 - `python3.14` exists in WSL.
-- `C:\Users\olive\bin` is on your Windows PATH.
+- `%USERPROFILE%\\bin` is on your Windows PATH.
 
 Files:
 - `activate-venv.cmd`

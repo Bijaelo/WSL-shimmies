@@ -1,12 +1,19 @@
 @echo off
-set "need_help="
+set "need_script_help="
+set "need_python_help="
 for %%A in (%*) do (
-  if /I "%%~A"=="-h" set "need_help=1"
-  if /I "%%~A"=="--help" set "need_help=1"
-  if /I "%%~A"=="/h" set "need_help=1"
-  if /I "%%~A"=="/help" set "need_help=1"
+  if /I "%%~A"=="-h" set "need_python_help=1"
+  if /I "%%~A"=="--help" set "need_python_help=1"
+  if /I "%%~A"=="/h" set "need_script_help=1"
+  if /I "%%~A"=="/help" set "need_script_help=1"
 )
-if defined need_help (
+if defined need_script_help (
+  echo Usage: venv ^<path-to-venv^>
+  echo Creates a venv in WSL with --without-pip, then bootstraps pip.
+  echo Example: venv C:\path\to\.venv
+  exit /b 0
+)
+if defined need_python_help (
   wsl.exe -e bash -lc "python3.14 -m venv --help"
   exit /b %ERRORLEVEL%
 )

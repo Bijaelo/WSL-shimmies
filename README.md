@@ -1,6 +1,6 @@
 # WSL Python Shims
 
-This repository contains Windows .cmd shims that forward Python and venv workflows to WSL using `wsl.exe`. They are designed for a source-built `python3.14` inside WSL.
+This repository contains Windows .cmd shims that forward Python and venv workflows to WSL using `wsl.exe`. They are designed for a source-built `python3.14` inside WSL. For information regarding how to install python3.14 see [this blog](https://linuxcapable.com/install-python-3-14-on-ubuntu-linux/#Compile_Python_314_from_Source_on_Ubuntu). 
 
 Usage highlights:
 - `python` and `py` run WSL `python3.14` with forwarded arguments.

@@ -10,6 +10,7 @@ Usage highlights:
 - `activate-venv` opens a WSL bash session with a venv activated.
 - `venv-run` runs a single command inside a venv.
 - `vpy` and `vpython` run `python` inside a venv. If the path points to a project folder, they fall back to `.venv` inside that folder.
+- `attach` updates the user PATH to include `%USERPROFILE%\\bin`.
 
 All scripts support `/h` or `/help` for usage text. Some also accept `-h` or `--help` where noted in the script.
 
@@ -20,6 +21,8 @@ Prerequisites:
 
 Files:
 - `activate-venv.cmd`
+- `attach.cmd`
+- `attach.ps1`
 - `pip.cmd`
 - `py.cmd`
 - `python.cmd`
